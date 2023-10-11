@@ -22,7 +22,7 @@ public class Dummy
 _ = new EntityWrap<Dummy>(new Dummy(), world);
 ```
 
-Это создаст новую сущность с компонентом `EntityWrapComponent`, на основе которого, конечно, можно создать фильтр:
+Это создаст новую сущность с компонентом `EntityWrapComponent`, на основе которого можно создать фильтр:
 ```csharp
 var filter = new EcsFilter(world).Inc<EntityWrapComponent>().Register();
 ```
