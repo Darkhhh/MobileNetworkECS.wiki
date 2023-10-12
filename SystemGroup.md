@@ -64,3 +64,8 @@ world.InjectToSystemGroups();
 
 В нем также указывается имя группы, которая должна быть внедрена.
 
+Дополнительно вызывается метод
+```csharp
+world.InjectSystemGroups();
+```
+
