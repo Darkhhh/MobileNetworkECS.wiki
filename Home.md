@@ -7,4 +7,4 @@ Welcome to the MobileNetworkECS wiki!
 - [Внедрение зависимостей](https://github.com/Darkhhh/MobileNetworkECS/wiki/Dependency-Injection)
 - [EntityWrap](https://github.com/Darkhhh/MobileNetworkECS/wiki/EntityWrap)
 - One Frame Components
-- Группы систем
+- [SystemGroups](https://github.com/Darkhhh/MobileNetworkECS/wiki/SystemGroup)
